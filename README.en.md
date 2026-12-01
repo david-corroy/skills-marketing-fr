@@ -2,9 +2,9 @@
 
 # Skills Marketing FR
 
-**47 marketing skills in French for Claude Code** — copywriting, acquisition, conversion, retention, growth. Not a translation: every skill is adapted to the French market (French examples, Brevo/Mailjet, euros incl./excl. VAT) and to French law (GDPR/CNIL, misleading commercial practices, influencer law, SMS rules), with an AI-visibility (GEO) layer built in.
+**48 marketing skills in French for Claude Code** — copywriting, acquisition, conversion, retention, growth. Not a translation: every skill is adapted to the French market (French examples, Brevo/Mailjet, euros incl./excl. VAT) and to French law (GDPR/CNIL, misleading commercial practices, influencer law, SMS rules), with an AI-visibility (GEO) layer built in.
 
-![Skills](https://img.shields.io/badge/skills-47%2F47-2ea44f) ![License](https://img.shields.io/badge/license-MIT-blue) ![Language](https://img.shields.io/badge/language-French-0055A4)
+![Skills](https://img.shields.io/badge/skills-48%2F48-2ea44f) ![License](https://img.shields.io/badge/license-MIT-blue) ![Language](https://img.shields.io/badge/language-French-0055A4)
 
 The skills themselves are written in French — this page is an overview for non-French readers.
 
@@ -29,6 +29,7 @@ The skills themselves are written in French — this page is an overview for non
 |---|---|
 | [`copywriting`](skills/copywriting/SKILL.md) | Page copy that converts — homepage, landing, pricing, hero — in French that sounds French |
 | [`copy-editing`](skills/copy-editing/SKILL.md) | Focused editing passes on existing copy without distorting the message or the author's voice |
+| [`humaniser`](skills/humaniser/SKILL.md) | Strip AI-writing tells from French text ("not X but Y", em dashes, forced triads, "Dans un monde où…") without changing what it says, based on Wikipedia's guides |
 | [`content-strategy`](skills/content-strategy/SKILL.md) | Decide what to publish: pillars, editorial calendar, topics targeting Google AND AI answer engines |
 | [`emails`](skills/emails/SKILL.md) | GDPR-compliant email sequences and automations (welcome, nurturing, reactivation) — Brevo/Mailjet workflows |
 | [`video`](skills/video/SKILL.md) | AI and programmatic video production: demos, explainers, social clips (Remotion, HeyGen, Veo, Sora…) |

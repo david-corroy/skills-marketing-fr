@@ -2,9 +2,9 @@
 
 # Skills Marketing FR
 
-**47 skills de marketing en francés para Claude Code** — copywriting, adquisición, conversión, retención, growth. No es una traducción: cada skill está adaptado al mercado francés (ejemplos franceses, Brevo/Mailjet, euros con/sin IVA) y al derecho francés (RGPD/CNIL, prácticas comerciales engañosas, ley de influencers, normas SMS), con la capa de visibilidad IA (GEO) integrada.
+**48 skills de marketing en francés para Claude Code** — copywriting, adquisición, conversión, retención, growth. No es una traducción: cada skill está adaptado al mercado francés (ejemplos franceses, Brevo/Mailjet, euros con/sin IVA) y al derecho francés (RGPD/CNIL, prácticas comerciales engañosas, ley de influencers, normas SMS), con la capa de visibilidad IA (GEO) integrada.
 
-![Skills](https://img.shields.io/badge/skills-47%2F47-2ea44f) ![Licencia](https://img.shields.io/badge/licencia-MIT-blue) ![Idioma](https://img.shields.io/badge/idioma-franc%C3%A9s-0055A4)
+![Skills](https://img.shields.io/badge/skills-48%2F48-2ea44f) ![Licencia](https://img.shields.io/badge/licencia-MIT-blue) ![Idioma](https://img.shields.io/badge/idioma-franc%C3%A9s-0055A4)
 
 Los skills están escritos en francés — esta página es una visión general para lectores no francófonos.
 
@@ -29,6 +29,7 @@ Los skills están escritos en francés — esta página es una visión general p
 |---|---|
 | [`copywriting`](skills/copywriting/SKILL.md) | Textos de páginas que convierten — home, landing, precios, hero — en francés que suena francés |
 | [`copy-editing`](skills/copy-editing/SKILL.md) | Revisión de textos existentes por pasadas específicas, sin desnaturalizar el mensaje ni la voz |
+| [`humaniser`](skills/humaniser/SKILL.md) | Eliminar los tics de escritura IA de un texto en francés («no X sino Y», rayas, tríadas forzadas, «Dans un monde où…») sin cambiar lo que dice, según las guías de Wikipedia |
 | [`content-strategy`](skills/content-strategy/SKILL.md) | Decidir qué publicar: pilares, calendario editorial, temas que apuntan a Google Y a los motores de respuesta IA |
 | [`emails`](skills/emails/SKILL.md) | Secuencias y automatizaciones de email conformes al RGPD (bienvenida, nurturing, reactivación) — Brevo/Mailjet |
 | [`video`](skills/video/SKILL.md) | Producción de vídeo con IA y programática: demos, explicativos, clips sociales (Remotion, HeyGen, Veo, Sora…) |

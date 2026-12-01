@@ -2,16 +2,16 @@
 
 # Skills Marketing FR
 
-**47 skills marketing en français pour Claude Code** — copywriting, acquisition, conversion, rétention, growth. Pas une traduction : une adaptation au marché français (exemples français, Brevo/Mailjet, euros HT/TTC) et au droit français (RGPD/CNIL, pratiques commerciales trompeuses L121-2, loi influenceurs, cadre SMS), avec la couche visibilité IA (GEO) intégrée à chaque étape.
+**48 skills marketing en français pour Claude Code** — copywriting, acquisition, conversion, rétention, growth. Pas une traduction : une adaptation au marché français (exemples français, Brevo/Mailjet, euros HT/TTC) et au droit français (RGPD/CNIL, pratiques commerciales trompeuses L121-2, loi influenceurs, cadre SMS), avec la couche visibilité IA (GEO) intégrée à chaque étape.
 
-![Skills](https://img.shields.io/badge/skills-47%2F47-2ea44f) ![Licence](https://img.shields.io/badge/licence-MIT-blue) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-0055A4)
+![Skills](https://img.shields.io/badge/skills-48%2F48-2ea44f) ![Licence](https://img.shields.io/badge/licence-MIT-blue) ![Langue](https://img.shields.io/badge/langue-fran%C3%A7ais-0055A4)
 
 Vous tapez « écris-moi la page tarifs » ou « mes clients résilient » dans Claude Code : le bon skill se déclenche tout seul et travaille avec les réflexes d'un marketeur français — pas d'un template anglophone traduit à la va-vite.
 
 ## Sommaire
 
 - [Comment les skills travaillent ensemble](#comment-les-skills-travaillent-ensemble)
-- [Catalogue des 47 skills](#catalogue-des-47-skills)
+- [Catalogue des 48 skills](#catalogue-des-48-skills)
   - [Stratégie & organisation](#stratégie--organisation)
   - [Contenu & copie](#contenu--copie)
   - [Acquisition](#acquisition)
@@ -72,7 +72,7 @@ Un skill isolé rend service. Le pack complet forme un système : le plan cadre 
 
 Conseil de démarrage : lancez d'abord [`product-marketing`](skills/product-marketing/SKILL.md). Il crée le document de contexte (`.agents/product-marketing.md`) que tous les autres skills lisent — vous ne répétez plus jamais qui vous êtes, ce que vous vendez et à qui.
 
-## Catalogue des 47 skills
+## Catalogue des 48 skills
 
 ### Stratégie & organisation
 
@@ -93,6 +93,7 @@ Conseil de démarrage : lancez d'abord [`product-marketing`](skills/product-mark
 |---|---|
 | [`copywriting`](skills/copywriting/SKILL.md) | Textes de pages qui convertissent — accueil, landing, tarifs, hero — en français qui sonne français |
 | [`copy-editing`](skills/copy-editing/SKILL.md) | Relecture d'un texte existant par passes ciblées, sans dénaturer le message ni la voix de l'auteur |
+| [`humaniser`](skills/humaniser/SKILL.md) | Retirer les tics d'écriture IA d'un texte (« pas X mais Y », tirets cadratins, triades, « Dans un monde où… ») sans changer ce qu'il dit, d'après les guides de Wikipédia |
 | [`content-strategy`](skills/content-strategy/SKILL.md) | Décider quoi publier : piliers, calendrier éditorial, sujets qui visent Google ET les moteurs de réponse IA |
 | [`emails`](skills/emails/SKILL.md) | Séquences et automations email (bienvenue, nurturing, réactivation) conformes RGPD — scénarios Brevo/Mailjet |
 | [`video`](skills/video/SKILL.md) | Production vidéo IA et programmatique : démos, explainers, clips sociaux (Remotion, HeyGen, Veo, Sora…) |
@@ -172,7 +173,7 @@ Dans Claude Code :
 /plugin install skills-marketing-fr@skills-marketing-fr
 ```
 
-Les 47 skills sont disponibles immédiatement, et les mises à jour suivent le repo.
+Les 48 skills sont disponibles immédiatement, et les mises à jour suivent le repo.
 
 ### Option 2 — Clone complet
 
