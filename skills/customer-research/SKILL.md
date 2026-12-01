@@ -1,6 +1,6 @@
 ---
 name: customer-research
-description: Quand l'utilisateur veut mener, analyser ou synthétiser de la recherche client. Déclencheurs : « recherche client », « voix du client », « VOC », « analyse les transcriptions », « entretiens clients », « analyse d'enquête », « analyse des tickets support », « construire des personas », « jobs to be done », « JTBD », « que disent les clients », « pourquoi les clients partent / achètent », « mining d'avis », « avis Google des concurrents », « recherche sur les forums », « où traîne mon audience ». Sert autant à analyser du matériau existant qu'à aller chercher de la donnée en ligne. Pour transformer la recherche en pages qui convertissent, voir cro.
+description: "Quand l'utilisateur veut mener, analyser ou synthétiser de la recherche client. Déclencheurs : « recherche client », « voix du client », « VOC », « analyse les transcriptions », « entretiens clients », « analyse d'enquête », « analyse des tickets support », « construire des personas », « jobs to be done », « JTBD », « que disent les clients », « pourquoi les clients partent / achètent », « mining d'avis », « avis Google des concurrents », « recherche sur les forums », « où traîne mon audience ». Sert autant à analyser du matériau existant qu'à aller chercher de la donnée en ligne. Pour transformer la recherche en pages qui convertissent, voir cro."
 metadata:
   version: 1.0.0
 ---

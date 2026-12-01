@@ -1,6 +1,6 @@
 ---
 name: cro
-description: Quand l'utilisateur veut améliorer le taux de conversion d'une page marketing ou d'un formulaire — accueil, landing page, page tarifs, page service, formulaire de contact ou de devis. Déclencheurs : « CRO », « optimisation de conversion », « cette page ne convertit pas », « personne ne remplit mon formulaire », « améliorer les conversions », « ma landing page ne marche pas », « taux de conversion faible », « cette page a besoin d'un coup de neuf », ou simplement une URL partagée avec une demande de feedback.
+description: "Quand l'utilisateur veut améliorer le taux de conversion d'une page marketing ou d'un formulaire — accueil, landing page, page tarifs, page service, formulaire de contact ou de devis. Déclencheurs : « CRO », « optimisation de conversion », « cette page ne convertit pas », « personne ne remplit mon formulaire », « améliorer les conversions », « ma landing page ne marche pas », « taux de conversion faible », « cette page a besoin d'un coup de neuf », ou simplement une URL partagée avec une demande de feedback."
 metadata:
   version: 1.0.0
 ---

@@ -1,6 +1,6 @@
 ---
 name: content-strategy
-description: Quand l'utilisateur veut planifier sa stratégie de contenu, décider quoi publier ou trouver des sujets. Déclencheurs : « stratégie de contenu », « stratégie éditoriale », « calendrier éditorial », « quels sujets traiter », « idées d'articles », « plan de contenu », « piliers de contenu », « cocon sémantique », « clusters thématiques », « je ne sais pas quoi écrire », « quoi publier sur mon blog ». À utiliser dès qu'il s'agit de DÉCIDER quoi produire, pas de rédiger. Pour améliorer un texte existant, voir copy-editing. Pour optimiser une page qui convertit mal, voir cro.
+description: "Quand l'utilisateur veut planifier sa stratégie de contenu, décider quoi publier ou trouver des sujets. Déclencheurs : « stratégie de contenu », « stratégie éditoriale », « calendrier éditorial », « quels sujets traiter », « idées d'articles », « plan de contenu », « piliers de contenu », « cocon sémantique », « clusters thématiques », « je ne sais pas quoi écrire », « quoi publier sur mon blog ». À utiliser dès qu'il s'agit de DÉCIDER quoi produire, pas de rédiger. Pour améliorer un texte existant, voir copy-editing. Pour optimiser une page qui convertit mal, voir cro."
 metadata:
   version: 1.0.0
 ---

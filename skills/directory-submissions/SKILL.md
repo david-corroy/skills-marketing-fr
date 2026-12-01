@@ -1,6 +1,6 @@
 ---
 name: directory-submissions
-description: Quand l'utilisateur veut inscrire son entreprise, son produit ou son cabinet dans des annuaires pour obtenir des backlinks, de la visibilité et des citations par les IA. Déclencheurs : « inscription annuaires », « soumettre aux annuaires », « backlinks d'annuaires », « référencer mon entreprise », « PagesJaunes », « Bing Places », « Trustpilot », « annuaire CCI », « fiches locales », « citations locales », « NAP », « où inscrire mon entreprise », « campagne de netlinking de base ». À utiliser pour la couche annuaires d'un lancement ou d'une stratégie de liens continue.
+description: "Quand l'utilisateur veut inscrire son entreprise, son produit ou son cabinet dans des annuaires pour obtenir des backlinks, de la visibilité et des citations par les IA. Déclencheurs : « inscription annuaires », « soumettre aux annuaires », « backlinks d'annuaires », « référencer mon entreprise », « PagesJaunes », « Bing Places », « Trustpilot », « annuaire CCI », « fiches locales », « citations locales », « NAP », « où inscrire mon entreprise », « campagne de netlinking de base ». À utiliser pour la couche annuaires d'un lancement ou d'une stratégie de liens continue."
 metadata:
   version: 1.0.0
 ---

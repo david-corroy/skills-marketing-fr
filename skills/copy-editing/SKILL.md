@@ -1,6 +1,6 @@
 ---
 name: copy-editing
-description: Quand l'utilisateur veut relire, corriger ou améliorer un texte marketing existant. Déclencheurs : « relis ce texte », « améliore cette page », « corrige mon copy », « c'est trop verbeux », « ça sonne bizarre », « resserre ce texte », « rafraîchis ce contenu », « ce contenu est daté », « audit de contenu », « reformule », « rends ça plus percutant ». À utiliser quand un texte existe déjà et doit être amélioré, pas réécrit de zéro. Pour décider quoi produire, voir content-strategy.
+description: "Quand l'utilisateur veut relire, corriger ou améliorer un texte marketing existant. Déclencheurs : « relis ce texte », « améliore cette page », « corrige mon copy », « c'est trop verbeux », « ça sonne bizarre », « resserre ce texte », « rafraîchis ce contenu », « ce contenu est daté », « audit de contenu », « reformule », « rends ça plus percutant ». À utiliser quand un texte existe déjà et doit être amélioré, pas réécrit de zéro. Pour décider quoi produire, voir content-strategy."
 metadata:
   version: 1.0.0
 ---

@@ -1,6 +1,6 @@
 ---
 name: emails
-description: Quand l'utilisateur veut créer ou optimiser une séquence email, une campagne automatisée, un scénario de nurturing ou un programme d'emails de cycle de vie. Déclencheurs : « séquence email », « séquence de bienvenue », « emails d'onboarding », « scénario Brevo », « automation Mailjet », « nurturing », « relance des inactifs », « emails de réactivation », « quels emails envoyer », « workflow email », « drip campaign », « cadence d'envoi ». Pour tout enchaînement automatisé de plusieurs emails. Pas pour la prospection à froid.
+description: "Quand l'utilisateur veut créer ou optimiser une séquence email, une campagne automatisée, un scénario de nurturing ou un programme d'emails de cycle de vie. Déclencheurs : « séquence email », « séquence de bienvenue », « emails d'onboarding », « scénario Brevo », « automation Mailjet », « nurturing », « relance des inactifs », « emails de réactivation », « quels emails envoyer », « workflow email », « drip campaign », « cadence d'envoi ». Pour tout enchaînement automatisé de plusieurs emails. Pas pour la prospection à froid."
 metadata:
   version: 1.0.0
 ---
